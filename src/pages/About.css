@@ -1,0 +1,2 @@
+/* About page. Section styles are shared in src/components/Sections.css; add page-specific rules here. */
+.about { min-height: 60vh; }

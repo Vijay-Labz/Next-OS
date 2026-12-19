@@ -1,0 +1,55 @@
+.solutions-page {
+  background-color: var(--surface-2);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.65;
+  font-size: 16px;
+  margin-top: 30px;
+}
+
+.solutions-page header {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.solutions-page header h1 {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.solutions-page section {
+  margin-bottom: 24px;
+}
+
+.solutions-page section h2 {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.solutions-page section p {
+  margin-bottom: 16px;
+}
+
+.solutions-page .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.solutions-page .btn:hover {
+  transform: translateY(-2px);
+}
+
+.solutions-page .btn.primary {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}

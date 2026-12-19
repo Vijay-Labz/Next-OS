@@ -1,0 +1,6 @@
+// Generated from the page list. Edit pages in src/pages, not this file.
+export const pages = [
+  { name: "Home", route: "/" },
+  { name: "Solutions", route: "/solutions" },
+  { name: "About", route: "/about" }
+]
